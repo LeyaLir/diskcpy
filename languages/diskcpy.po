@@ -1,0 +1,104 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: main.rscancel
+msgid "Cancel"
+msgstr ""
+
+#: main.rscopy
+msgctxt "main.rscopy"
+msgid "Copy"
+msgstr ""
+
+#: main.rscopyed
+msgid "Copyed %dKB"
+msgstr ""
+
+#: main.rscopyfinished
+msgid "Copying finished sucessfully!"
+msgstr ""
+
+#: main.rsdriverewrite
+msgid "Are you really want to copy media? This will may erase all data on destination!"
+msgstr ""
+
+#: main.rsdsthasnospaceleft
+msgid "Copy failed, check if destination has needing space!"
+msgstr ""
+
+#: main.rsfile
+msgid "File..."
+msgstr ""
+
+#: main.rsfilerewrite
+msgid "Are you really want to copy media? This will may erase destination file!"
+msgstr ""
+
+#: main.rshidesectors
+msgid "Hide sectors"
+msgstr ""
+
+#: main.rssector
+msgid "Sector: %d"
+msgstr ""
+
+#: main.rsshowsectors
+msgctxt "main.rsshowsectors"
+msgid "Show sectors"
+msgstr ""
+
+#: main.rssourcedstexists
+msgid "Copy failed, check if source and destination exists and ready!"
+msgstr ""
+
+#: main.rssourcemorethandest
+msgid "The source is more large than destination, copy may failure! Proceed otherwise?"
+msgstr ""
+
+#: tform1.button1.caption
+msgid "First"
+msgstr ""
+
+#: tform1.button2.caption
+msgid "< Prev"
+msgstr ""
+
+#: tform1.button3.caption
+msgid "Next >"
+msgstr ""
+
+#: tform1.button4.caption
+msgctxt "TFORM1.BUTTON4.CAPTION"
+msgid "Copy"
+msgstr ""
+
+#: tform1.button5.caption
+msgctxt "TFORM1.BUTTON5.CAPTION"
+msgid "Show sectors"
+msgstr ""
+
+#: tform1.button6.caption
+msgid "Test"
+msgstr ""
+
+#: tform1.caption
+msgctxt "TFORM1.CAPTION"
+msgid "Drive copy"
+msgstr ""
+
+#: tform1.label1.caption
+msgid "Source:"
+msgstr ""
+
+#: tform1.label2.caption
+msgid "Destination:"
+msgstr ""
+
+#: tform1.listview1.columns[0].caption
+msgid "Code"
+msgstr ""
+
+#: tform1.listview1.columns[1].caption
+msgid "Text"
+msgstr ""
+

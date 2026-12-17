@@ -1,0 +1,10 @@
+lib/
+backup/
+*.exe
+*.o
+*.ppu
+*.compiled
+*.lrj
+*.lrt
+*.lps
+/diskcpy

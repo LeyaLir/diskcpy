@@ -1,0 +1,243 @@
+object Form1: TForm1
+  Left = 243
+  Height = 160
+  Top = 150
+  Width = 590
+  Caption = 'Drive copy'
+  ClientHeight = 160
+  ClientWidth = 590
+  Constraints.MaxHeight = 160
+  Constraints.MinHeight = 160
+  OnActivate = FormActivate
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnResize = FormResize
+  OnShow = FormShow
+  Position = poScreenCenter
+  LCLVersion = '2.0.12.0'
+  object Panel1: TPanel
+    Left = 5
+    Height = 230
+    Top = 120
+    Width = 578
+    Anchors = [akTop, akLeft, akRight]
+    BevelOuter = bvNone
+    ClientHeight = 230
+    ClientWidth = 578
+    Color = clForm
+    ParentColor = False
+    TabOrder = 5
+    Visible = False
+    object Button3: TButton
+      Left = 166
+      Height = 24
+      Top = -1
+      Width = 75
+      Caption = 'Next >'
+      OnClick = Button3Click
+      TabOrder = 0
+    end
+    object Button2: TButton
+      Left = 83
+      Height = 24
+      Top = -1
+      Width = 75
+      Caption = '< Prev'
+      OnClick = Button2Click
+      TabOrder = 1
+    end
+    object Button1: TButton
+      Left = 0
+      Height = 24
+      Top = -1
+      Width = 75
+      Caption = 'First'
+      OnClick = Button1Click
+      TabOrder = 2
+    end
+    object ListView1: TListView
+      Left = 0
+      Height = 198
+      Top = 32
+      Width = 578
+      Anchors = [akTop, akLeft, akRight, akBottom]
+      Columns = <      
+        item
+          Caption = 'Code'
+          Width = 55
+        end      
+        item
+          Caption = 'Text'
+          MaxWidth = 160
+          MinWidth = 160
+          Width = 160
+        end>
+      Font.CharSet = RUSSIAN_CHARSET
+      Font.Color = clBlack
+      Font.Height = -21
+      Font.Name = 'Courier New'
+      Font.Pitch = fpFixed
+      Font.Quality = fqDraft
+      Font.Style = [fsBold]
+      ParentFont = False
+      ReadOnly = True
+      ScrollBars = ssAutoBoth
+      TabOrder = 3
+      ViewStyle = vsReport
+      OnResize = ListView1Resize
+    end
+  end
+  object ComboBox1: TComboBox
+    AnchorSideLeft.Control = Owner
+    AnchorSideTop.Control = Label1
+    AnchorSideTop.Side = asrBottom
+    AnchorSideRight.Control = Owner
+    AnchorSideRight.Side = asrBottom
+    Left = 5
+    Height = 23
+    Top = 20
+    Width = 580
+    Anchors = [akTop, akLeft, akRight]
+    BorderSpacing.Left = 5
+    BorderSpacing.Right = 5
+    ItemHeight = 15
+    OnGetItems = ComboBox1GetItems
+    OnSelect = ComboBox1Select
+    Style = csDropDownList
+    TabOrder = 0
+  end
+  object Label1: TLabel
+    AnchorSideLeft.Control = ComboBox1
+    AnchorSideTop.Control = Owner
+    Left = 5
+    Height = 15
+    Top = 5
+    Width = 39
+    BorderSpacing.Top = 5
+    Caption = 'Source:'
+    ParentColor = False
+  end
+  object Label2: TLabel
+    AnchorSideLeft.Control = ComboBox1
+    AnchorSideTop.Control = ComboBox1
+    AnchorSideTop.Side = asrBottom
+    Left = 5
+    Height = 15
+    Top = 43
+    Width = 63
+    Caption = 'Destination:'
+    ParentColor = False
+  end
+  object ComboBox2: TComboBox
+    AnchorSideLeft.Control = ComboBox1
+    AnchorSideTop.Control = Label2
+    AnchorSideTop.Side = asrBottom
+    AnchorSideRight.Control = ComboBox1
+    AnchorSideRight.Side = asrBottom
+    Left = 5
+    Height = 23
+    Top = 58
+    Width = 580
+    Anchors = [akTop, akLeft, akRight]
+    ItemHeight = 15
+    OnGetItems = ComboBox1GetItems
+    OnSelect = ComboBox2Select
+    Style = csDropDownList
+    TabOrder = 1
+  end
+  object Button4: TButton
+    AnchorSideTop.Control = Button5
+    AnchorSideRight.Control = ComboBox2
+    AnchorSideRight.Side = asrBottom
+    Left = 510
+    Height = 25
+    Top = 86
+    Width = 75
+    Anchors = [akTop, akRight]
+    AutoSize = True
+    Caption = 'Copy'
+    Constraints.MinWidth = 75
+    OnClick = Button4Click
+    TabOrder = 2
+  end
+  object StatusBar1: TStatusBar
+    Left = 0
+    Height = 23
+    Top = 137
+    Width = 590
+    Panels = <    
+      item
+        Width = 150
+      end    
+      item
+        Width = 50
+      end>
+    SimplePanel = False
+  end
+  object Button5: TButton
+    AnchorSideLeft.Control = ComboBox1
+    AnchorSideTop.Control = ComboBox2
+    AnchorSideTop.Side = asrBottom
+    Left = 5
+    Height = 25
+    Top = 86
+    Width = 95
+    AutoSize = True
+    BorderSpacing.Top = 5
+    Caption = 'Show sectors'
+    OnClick = Button5Click
+    TabOrder = 6
+  end
+  object ProgressBar1: TProgressBar
+    Left = 151
+    Height = 19
+    Top = 140
+    Width = 148
+    Anchors = [akLeft, akBottom]
+    Smooth = True
+    TabOrder = 3
+    Visible = False
+  end
+  object ComboBox3: TComboBox
+    AnchorSideTop.Control = Button5
+    AnchorSideRight.Control = Button6
+    Left = 327
+    Height = 23
+    Top = 86
+    Width = 100
+    Anchors = [akTop, akRight]
+    ItemHeight = 15
+    Style = csDropDownList
+    TabOrder = 7
+  end
+  object Button6: TButton
+    AnchorSideLeft.Side = asrBottom
+    AnchorSideTop.Control = ComboBox3
+    AnchorSideRight.Control = Button4
+    AnchorSideBottom.Control = Button5
+    AnchorSideBottom.Side = asrBottom
+    Left = 427
+    Height = 25
+    Top = 86
+    Width = 75
+    Anchors = [akTop, akRight, akBottom]
+    BorderSpacing.Right = 8
+    Caption = 'Test'
+    OnClick = Button6Click
+    TabOrder = 8
+  end
+  object OpenDialog1: TOpenDialog
+    Filter = 'All images|*.imgz; *.img|Compressed image|*.imgz|Uncompressed image|*.img'
+    OnTypeChange = OpenDialog1TypeChange
+    Left = 184
+    Top = 8
+  end
+  object SaveDialog1: TSaveDialog
+    DefaultExt = '.imgz'
+    Filter = 'Compressed image|*.imgz|Uncompressed image|*.img'
+    OnTypeChange = SaveDialog1TypeChange
+    Options = [ofPathMustExist, ofEnableSizing, ofViewDetail]
+    Left = 232
+    Top = 8
+  end
+end

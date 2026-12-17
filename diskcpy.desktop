@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Disk Copy
+Comment=Copy media and archives
+Exec=diskcpy
+Icon=palimpsest
+Terminal=false
+Type=Application
+StartupNotify=true
+X-GNOME-DocPath=palimpsest/palimpsest.xml
+Categories=GNOME;GTK;Utility;HardwareSettings;Settings;

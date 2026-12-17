@@ -1,0 +1,725 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectOptions>
+    <Version Value="11"/>
+    <PathDelim Value="\"/>
+    <General>
+      <MainUnit Value="0"/>
+      <ResourceType Value="res"/>
+      <UseXPManifest Value="True"/>
+      <XPManifest>
+        <ExecutionLevel Value="requireAdministrator"/>
+      </XPManifest>
+      <Icon Value="0"/>
+    </General>
+    <i18n>
+      <EnableI18N Value="True"/>
+      <OutDir Value="languages"/>
+    </i18n>
+    <VersionInfo>
+      <UseVersionInfo Value="True"/>
+      <AutoIncrementBuild Value="True"/>
+      <MajorVersionNr Value="1"/>
+      <MinorVersionNr Value="1"/>
+      <RevisionNr Value="1"/>
+      <BuildNr Value="125"/>
+      <StringTable CompanyName="OAS LLC" FileDescription="Flash\Disk drive copy utility. Support img and imgz drive images." InternalName="Drive copy" LegalCopyright="2021 Ivan Batalin" OriginalFilename="diskcpy.exe" ProductName="Drive copy" ProductVersion="1.0.0.0"/>
+    </VersionInfo>
+    <BuildModes Count="4" Active="Windows64">
+      <Item1 Name="Debug" Default="True"/>
+      <Item2 Name="Windows64">
+        <MacroValues Count="1">
+          <Macro1 Name="LCLWidgetType" Value="win32"/>
+        </MacroValues>
+        <CompilerOptions>
+          <Version Value="11"/>
+          <PathDelim Value="\"/>
+          <Target>
+            <Filename Value="diskcpy_win64"/>
+          </Target>
+          <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+          </SearchPaths>
+          <CodeGeneration>
+            <SmartLinkUnit Value="True"/>
+            <TargetCPU Value="x86_64"/>
+            <TargetOS Value="win64"/>
+            <Optimizations>
+              <OptimizationLevel Value="3"/>
+            </Optimizations>
+            <SmallerCode Value="True"/>
+          </CodeGeneration>
+          <Linking>
+            <Debugging>
+              <GenerateDebugInfo Value="False"/>
+              <StripSymbols Value="True"/>
+            </Debugging>
+            <LinkSmart Value="True"/>
+            <Options>
+              <Win32>
+                <GraphicApplication Value="True"/>
+              </Win32>
+            </Options>
+          </Linking>
+          <Other>
+            <CustomOptions Value="-dUseCThreads"/>
+          </Other>
+        </CompilerOptions>
+      </Item2>
+      <Item3 Name="Linux64">
+        <CompilerOptions>
+          <Version Value="11"/>
+          <PathDelim Value="\"/>
+          <Target>
+            <Filename Value="diskcpy_linux64"/>
+          </Target>
+          <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+          </SearchPaths>
+          <CodeGeneration>
+            <SmartLinkUnit Value="True"/>
+            <TargetCPU Value="x86_64"/>
+            <TargetOS Value="linux"/>
+            <Optimizations>
+              <OptimizationLevel Value="3"/>
+            </Optimizations>
+            <SmallerCode Value="True"/>
+          </CodeGeneration>
+          <Linking>
+            <Debugging>
+              <GenerateDebugInfo Value="False"/>
+              <StripSymbols Value="True"/>
+            </Debugging>
+            <LinkSmart Value="True"/>
+            <Options>
+              <Win32>
+                <GraphicApplication Value="True"/>
+              </Win32>
+            </Options>
+          </Linking>
+          <Other>
+            <CustomOptions Value="-dUseCThreads"/>
+          </Other>
+        </CompilerOptions>
+      </Item3>
+      <Item4 Name="Linux32">
+        <CompilerOptions>
+          <Version Value="11"/>
+          <PathDelim Value="\"/>
+          <Target>
+            <Filename Value="diskcpy_linux32" ApplyConventions="False"/>
+          </Target>
+          <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+          </SearchPaths>
+          <CodeGeneration>
+            <SmartLinkUnit Value="True"/>
+            <TargetCPU Value="i386"/>
+            <TargetOS Value="linux"/>
+            <Optimizations>
+              <OptimizationLevel Value="3"/>
+            </Optimizations>
+            <SmallerCode Value="True"/>
+          </CodeGeneration>
+          <Linking>
+            <Debugging>
+              <GenerateDebugInfo Value="False"/>
+              <StripSymbols Value="True"/>
+            </Debugging>
+            <LinkSmart Value="True"/>
+            <Options>
+              <Win32>
+                <GraphicApplication Value="True"/>
+              </Win32>
+            </Options>
+          </Linking>
+          <Other>
+            <CustomOptions Value="-dUseCThreads"/>
+          </Other>
+        </CompilerOptions>
+      </Item4>
+      <SharedMatrixOptions Count="1">
+        <Item1 ID="171825837516" Modes="Windows64" Type="IDEMacro" MacroName="LCLWidgetType" Value="win32"/>
+      </SharedMatrixOptions>
+    </BuildModes>
+    <PublishOptions>
+      <Version Value="2"/>
+    </PublishOptions>
+    <RunParams>
+      <local>
+        <LaunchingApplication PathPlusParams="\usr\bin\xterm -T 'Lazarus Run Output' -e $(LazarusDir)\tools\runwait.sh $(TargetCmdLine)"/>
+      </local>
+      <FormatVersion Value="2"/>
+      <Modes Count="1">
+        <Mode0 Name="default">
+          <local>
+            <LaunchingApplication PathPlusParams="\usr\bin\xterm -T 'Lazarus Run Output' -e $(LazarusDir)\tools\runwait.sh $(TargetCmdLine)"/>
+          </local>
+        </Mode0>
+      </Modes>
+    </RunParams>
+    <RequiredPackages Count="1">
+      <Item1>
+        <PackageName Value="LCL"/>
+      </Item1>
+    </RequiredPackages>
+    <Units Count="63">
+      <Unit0>
+        <Filename Value="diskcpy.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="4"/>
+        <CursorPos X="32" Y="8"/>
+        <UsageCount Value="82"/>
+        <Loaded Value="True"/>
+      </Unit0>
+      <Unit1>
+        <Filename Value="main.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="Form1"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="830"/>
+        <CursorPos X="43" Y="842"/>
+        <UsageCount Value="82"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit1>
+      <Unit2>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\win\wininc\defines.inc"/>
+        <TopLine Value="437"/>
+        <CursorPos X="6" Y="446"/>
+        <UsageCount Value="26"/>
+      </Unit2>
+      <Unit3>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\win\wininc\struct.inc"/>
+        <TopLine Value="2095"/>
+        <CursorPos X="29" Y="2113"/>
+        <UsageCount Value="27"/>
+      </Unit3>
+      <Unit4>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\win\wininc\redef.inc"/>
+        <TopLine Value="406"/>
+        <CursorPos X="10" Y="424"/>
+        <UsageCount Value="27"/>
+      </Unit4>
+      <Unit5>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\win\wininc\func.inc"/>
+        <TopLine Value="160"/>
+        <CursorPos X="16" Y="178"/>
+        <UsageCount Value="27"/>
+      </Unit5>
+      <Unit6>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\win\sysutils.pp"/>
+        <TopLine Value="896"/>
+        <CursorPos X="3" Y="903"/>
+        <UsageCount Value="27"/>
+      </Unit6>
+      <Unit7>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\win\wininc\base.inc"/>
+        <TopLine Value="58"/>
+        <CursorPos X="6" Y="76"/>
+        <UsageCount Value="27"/>
+      </Unit7>
+      <Unit8>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\packages\winunits-jedi\src\jwawinioctl.pas"/>
+        <UnitName Value="JwaWinIoctl"/>
+        <TopLine Value="3338"/>
+        <CursorPos X="9" Y="3368"/>
+        <UsageCount Value="27"/>
+      </Unit8>
+      <Unit9>
+        <Filename Value="C:\lazarus\lcl\dialogs.pp"/>
+        <UnitName Value="Dialogs"/>
+        <TopLine Value="178"/>
+        <CursorPos X="14" Y="195"/>
+        <UsageCount Value="25"/>
+      </Unit9>
+      <Unit10>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\objpas\classes\classesh.inc"/>
+        <TopLine Value="837"/>
+        <CursorPos X="21" Y="859"/>
+        <UsageCount Value="23"/>
+      </Unit10>
+      <Unit11>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\win\tthread.inc"/>
+        <TopLine Value="47"/>
+        <CursorPos X="3" Y="49"/>
+        <UsageCount Value="23"/>
+      </Unit11>
+      <Unit12>
+        <Filename Value="C:\lazarus\lcl\fileutil.pas"/>
+        <UnitName Value="FileUtil"/>
+        <TopLine Value="183"/>
+        <CursorPos X="15" Y="200"/>
+        <UsageCount Value="23"/>
+      </Unit12>
+      <Unit13>
+        <Filename Value="C:\lazarus\lcl\include\winfileutil.inc"/>
+        <TopLine Value="301"/>
+        <CursorPos X="24" Y="310"/>
+        <UsageCount Value="23"/>
+      </Unit13>
+      <Unit14>
+        <Filename Value="C:\lazarus\lcl\translations.pas"/>
+        <UnitName Value="Translations"/>
+        <TopLine Value="91"/>
+        <CursorPos Y="91"/>
+        <UsageCount Value="23"/>
+      </Unit14>
+      <Unit15>
+        <Filename Value="C:\lazarus\lcl\defaulttranslator.pas"/>
+        <UnitName Value="DefaultTranslator"/>
+        <UsageCount Value="23"/>
+      </Unit15>
+      <Unit16>
+        <Filename Value="C:\lazarus\lcl\interfaces\win32\win32object.inc"/>
+        <TopLine Value="376"/>
+        <CursorPos Y="394"/>
+        <UsageCount Value="22"/>
+      </Unit16>
+      <Unit17>
+        <Filename Value="C:\lazarus\lcl\controls.pp"/>
+        <UnitName Value="Controls"/>
+        <TopLine Value="33"/>
+        <CursorPos X="3" Y="51"/>
+        <UsageCount Value="22"/>
+      </Unit17>
+      <Unit18>
+        <Filename Value="SetupAPI.pas"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="249"/>
+        <CursorPos X="27" Y="266"/>
+        <UsageCount Value="38"/>
+        <Loaded Value="True"/>
+      </Unit18>
+      <Unit19>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\packages\paszlib\src\zstream.pp"/>
+        <TopLine Value="57"/>
+        <CursorPos X="23" Y="75"/>
+        <UsageCount Value="18"/>
+      </Unit19>
+      <Unit20>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\inc\objpash.inc"/>
+        <TopLine Value="167"/>
+        <CursorPos X="23" Y="185"/>
+        <UsageCount Value="18"/>
+      </Unit20>
+      <Unit21>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\objpas\classes\streams.inc"/>
+        <TopLine Value="459"/>
+        <CursorPos X="16" Y="483"/>
+        <UsageCount Value="18"/>
+      </Unit21>
+      <Unit22>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\objpas\sysutils\filutilh.inc"/>
+        <TopLine Value="68"/>
+        <CursorPos X="16" Y="89"/>
+        <UsageCount Value="18"/>
+      </Unit22>
+      <Unit23>
+        <Filename Value="C:\lazarus\lcl\stdctrls.pp"/>
+        <UnitName Value="StdCtrls"/>
+        <TopLine Value="440"/>
+        <CursorPos X="14" Y="458"/>
+        <UsageCount Value="16"/>
+      </Unit23>
+      <Unit24>
+        <Filename Value="C:\lazarus\lcl\include\filedialog.inc"/>
+        <CursorPos X="7" Y="30"/>
+        <UsageCount Value="16"/>
+      </Unit24>
+      <Unit25>
+        <Filename Value="C:\lazarus\lcl\include\commondialog.inc"/>
+        <TopLine Value="94"/>
+        <CursorPos X="3" Y="119"/>
+        <UsageCount Value="16"/>
+      </Unit25>
+      <Unit26>
+        <Filename Value="C:\home\lirein\Документы\disklist\unit1.pas"/>
+        <UnitName Value="Unit1"/>
+        <TopLine Value="47"/>
+        <CursorPos Y="81"/>
+        <UsageCount Value="13"/>
+      </Unit26>
+      <Unit27>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\lclunicodedata.pas"/>
+        <UnitName Value="LCLUnicodeData"/>
+        <TopLine Value="203"/>
+        <CursorPos Y="239"/>
+        <UsageCount Value="9"/>
+      </Unit27>
+      <Unit28>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\lclintf.pas"/>
+        <UnitName Value="LCLIntf"/>
+        <TopLine Value="210"/>
+        <CursorPos Y="246"/>
+        <UsageCount Value="9"/>
+      </Unit28>
+      <Unit29>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\lcltype.pp"/>
+        <UnitName Value="LCLType"/>
+        <TopLine Value="3140"/>
+        <CursorPos X="5" Y="3176"/>
+        <UsageCount Value="9"/>
+      </Unit29>
+      <Unit30>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\lclbase.pas"/>
+        <UnitName Value="LCLBase"/>
+        <TopLine Value="31"/>
+        <CursorPos Y="55"/>
+        <UsageCount Value="9"/>
+      </Unit30>
+      <Unit31>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\lclclasses.pp"/>
+        <UnitName Value="LCLClasses"/>
+        <TopLine Value="194"/>
+        <CursorPos Y="230"/>
+        <UsageCount Value="9"/>
+      </Unit31>
+      <Unit32>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\objpas\convutils.pp"/>
+        <CursorPos X="10"/>
+        <UsageCount Value="9"/>
+      </Unit32>
+      <Unit33>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\objpas\convutil.inc"/>
+        <TopLine Value="247"/>
+        <UsageCount Value="9"/>
+      </Unit33>
+      <Unit34>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\linux\unxsysch.inc"/>
+        <CursorPos X="17" Y="18"/>
+        <UsageCount Value="9"/>
+      </Unit34>
+      <Unit35>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\linux\ptypes.inc"/>
+        <UsageCount Value="12"/>
+      </Unit35>
+      <Unit36>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\unix\unixtype.pp"/>
+        <CursorPos X="8" Y="21"/>
+        <UsageCount Value="12"/>
+      </Unit36>
+      <Unit37>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\unix\unix.pp"/>
+        <UnitName Value="Unix"/>
+        <TopLine Value="1310"/>
+        <CursorPos X="14" Y="1325"/>
+        <UsageCount Value="11"/>
+      </Unit37>
+      <Unit38>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\unix\unxovlh.inc"/>
+        <CursorPos X="10" Y="18"/>
+        <UsageCount Value="11"/>
+      </Unit38>
+      <Unit39>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\unix\unxovl.inc"/>
+        <CursorPos X="15" Y="25"/>
+        <UsageCount Value="11"/>
+      </Unit39>
+      <Unit40>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\linux\unxsysc.inc"/>
+        <UsageCount Value="11"/>
+      </Unit40>
+      <Unit41>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\linux\x86_64\sysnr.inc"/>
+        <TopLine Value="11"/>
+        <CursorPos X="3" Y="26"/>
+        <UsageCount Value="11"/>
+      </Unit41>
+      <Unit42>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\linux\linux.pp"/>
+        <UnitName Value="Linux"/>
+        <TopLine Value="478"/>
+        <CursorPos Y="514"/>
+        <UsageCount Value="9"/>
+      </Unit42>
+      <Unit43>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\unix\unixutil.pp"/>
+        <TopLine Value="23"/>
+        <UsageCount Value="10"/>
+      </Unit43>
+      <Unit44>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\unix\baseunix.pp"/>
+        <UnitName Value="BaseUnix"/>
+        <TopLine Value="57"/>
+        <UsageCount Value="9"/>
+      </Unit44>
+      <Unit45>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\defaulttranslator.pas"/>
+        <UnitName Value="DefaultTranslator"/>
+        <TopLine Value="97"/>
+        <CursorPos X="29" Y="117"/>
+        <UsageCount Value="9"/>
+      </Unit45>
+      <Unit46>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\fileutil.pas"/>
+        <UnitName Value="FileUtil"/>
+        <TopLine Value="199"/>
+        <CursorPos X="10" Y="217"/>
+        <UsageCount Value="9"/>
+      </Unit46>
+      <Unit47>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\include\fileutil.inc"/>
+        <TopLine Value="102"/>
+        <CursorPos X="32" Y="104"/>
+        <UsageCount Value="9"/>
+      </Unit47>
+      <Unit48>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\objpas\objpas.pp"/>
+        <TopLine Value="205"/>
+        <CursorPos X="23" Y="220"/>
+        <UsageCount Value="9"/>
+      </Unit48>
+      <Unit49>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\inc\systemh.inc"/>
+        <TopLine Value="975"/>
+        <CursorPos X="11" Y="993"/>
+        <UsageCount Value="9"/>
+      </Unit49>
+      <Unit50>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\linux\system.pp"/>
+        <UnitName Value="System"/>
+        <TopLine Value="124"/>
+        <CursorPos X="4" Y="126"/>
+        <UsageCount Value="9"/>
+      </Unit50>
+      <Unit51>
+        <Filename Value="C:\lazarus\fpc\2.4.2\source\rtl\objpas\sysutils\osutilsh.inc"/>
+        <CursorPos X="31" Y="15"/>
+        <UsageCount Value="9"/>
+      </Unit51>
+      <Unit52>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\include\unixfileutil.inc"/>
+        <TopLine Value="290"/>
+        <CursorPos Y="309"/>
+        <UsageCount Value="11"/>
+      </Unit52>
+      <Unit53>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\objpas\sysutils\osutilsh.inc"/>
+        <TopLine Value="28"/>
+        <CursorPos X="17" Y="29"/>
+        <UsageCount Value="11"/>
+      </Unit53>
+      <Unit54>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\unix\sysutils.pp"/>
+        <TopLine Value="163"/>
+        <CursorPos Y="163"/>
+        <UsageCount Value="11"/>
+      </Unit54>
+      <Unit55>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\unix\bunxh.inc"/>
+        <TopLine Value="43"/>
+        <CursorPos X="18" Y="60"/>
+        <UsageCount Value="11"/>
+      </Unit55>
+      <Unit56>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\packages\fcl-process\src\process.pp"/>
+        <TopLine Value="51"/>
+        <UsageCount Value="10"/>
+      </Unit56>
+      <Unit57>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\objpas\sysutils\filutilh.inc"/>
+        <TopLine Value="68"/>
+        <CursorPos X="10" Y="99"/>
+        <UsageCount Value="10"/>
+      </Unit57>
+      <Unit58>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\objpas\sysutils\sysutils.inc"/>
+        <TopLine Value="36"/>
+        <CursorPos X="17" Y="28"/>
+        <UsageCount Value="10"/>
+      </Unit58>
+      <Unit59>
+        <Filename Value="C:\usr\share\fpcsrc\2.4.2\rtl\objpas\sysutils\fina.inc"/>
+        <TopLine Value="187"/>
+        <CursorPos X="10" Y="205"/>
+        <UsageCount Value="10"/>
+      </Unit59>
+      <Unit60>
+        <Filename Value="C:\usr\lib\lazarus\0.9.30\lcl\lclproc.pas"/>
+        <UnitName Value="LCLProc"/>
+        <TopLine Value="1525"/>
+        <CursorPos X="21" Y="1548"/>
+        <UsageCount Value="10"/>
+      </Unit60>
+      <Unit61>
+        <Filename Value="C:\lazarus\fpc\3.2.0\source\rtl\objpas\sysutils\osutilsh.inc"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="19"/>
+        <CursorPos X="41" Y="35"/>
+        <UsageCount Value="11"/>
+        <Loaded Value="True"/>
+      </Unit61>
+      <Unit62>
+        <Filename Value="C:\lazarus\fpc\3.2.0\source\rtl\win\sysutils.pp"/>
+        <UnitName Value="SysUtils"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="1273"/>
+        <CursorPos X="17" Y="1275"/>
+        <UsageCount Value="11"/>
+        <Loaded Value="True"/>
+      </Unit62>
+    </Units>
+    <JumpHistory Count="30" HistoryIndex="29">
+      <Position1>
+        <Filename Value="main.pas"/>
+        <Caret Line="506" Column="3" TopLine="499"/>
+      </Position1>
+      <Position2>
+        <Filename Value="main.pas"/>
+        <Caret Line="517" Column="51" TopLine="506"/>
+      </Position2>
+      <Position3>
+        <Filename Value="main.pas"/>
+        <Caret Line="520" Column="47" TopLine="502"/>
+      </Position3>
+      <Position4>
+        <Filename Value="main.pas"/>
+        <Caret Line="515" Column="64" TopLine="502"/>
+      </Position4>
+      <Position5>
+        <Filename Value="main.pas"/>
+        <Caret Line="522" Column="27" TopLine="502"/>
+      </Position5>
+      <Position6>
+        <Filename Value="main.pas"/>
+        <Caret Line="520" TopLine="502"/>
+      </Position6>
+      <Position7>
+        <Filename Value="main.pas"/>
+        <Caret Line="519" TopLine="502"/>
+      </Position7>
+      <Position8>
+        <Filename Value="main.pas"/>
+        <Caret Line="516" Column="68" TopLine="502"/>
+      </Position8>
+      <Position9>
+        <Filename Value="main.pas"/>
+        <Caret Line="519" TopLine="502"/>
+      </Position9>
+      <Position10>
+        <Filename Value="main.pas"/>
+        <Caret Line="521" TopLine="502"/>
+      </Position10>
+      <Position11>
+        <Filename Value="main.pas"/>
+        <Caret Line="595" Column="49" TopLine="575"/>
+      </Position11>
+      <Position12>
+        <Filename Value="main.pas"/>
+        <Caret Line="833" Column="14" TopLine="827"/>
+      </Position12>
+      <Position13>
+        <Filename Value="C:\lazarus\fpc\3.2.0\source\rtl\objpas\sysutils\osutilsh.inc"/>
+        <Caret Line="36" Column="10" TopLine="20"/>
+      </Position13>
+      <Position14>
+        <Filename Value="C:\lazarus\fpc\3.2.0\source\rtl\objpas\sysutils\osutilsh.inc"/>
+        <Caret Line="35" Column="10" TopLine="20"/>
+      </Position14>
+      <Position15>
+        <Filename Value="C:\lazarus\fpc\3.2.0\source\rtl\objpas\sysutils\osutilsh.inc"/>
+        <Caret Line="33" Column="17" TopLine="20"/>
+      </Position15>
+      <Position16>
+        <Filename Value="C:\lazarus\fpc\3.2.0\source\rtl\win\sysutils.pp"/>
+        <Caret Line="1275" Column="17" TopLine="1273"/>
+      </Position16>
+      <Position17>
+        <Filename Value="main.pas"/>
+        <Caret Line="443" TopLine="434"/>
+      </Position17>
+      <Position18>
+        <Filename Value="main.pas"/>
+        <Caret Line="445" TopLine="434"/>
+      </Position18>
+      <Position19>
+        <Filename Value="main.pas"/>
+        <Caret Line="440" TopLine="434"/>
+      </Position19>
+      <Position20>
+        <Filename Value="main.pas"/>
+        <Caret Line="443" TopLine="418"/>
+      </Position20>
+      <Position21>
+        <Filename Value="main.pas"/>
+        <Caret Line="444" Column="33" TopLine="418"/>
+      </Position21>
+      <Position22>
+        <Filename Value="main.pas"/>
+        <Caret Line="443" TopLine="418"/>
+      </Position22>
+      <Position23>
+        <Filename Value="main.pas"/>
+        <Caret Line="445" Column="10" TopLine="427"/>
+      </Position23>
+      <Position24>
+        <Filename Value="main.pas"/>
+        <Caret Line="451" TopLine="430"/>
+      </Position24>
+      <Position25>
+        <Filename Value="main.pas"/>
+        <Caret Line="453" TopLine="430"/>
+      </Position25>
+      <Position26>
+        <Filename Value="main.pas"/>
+        <Caret Line="487" Column="16" TopLine="467"/>
+      </Position26>
+      <Position27>
+        <Filename Value="main.pas"/>
+        <Caret Line="490" TopLine="467"/>
+      </Position27>
+      <Position28>
+        <Filename Value="main.pas"/>
+        <Caret Line="604" TopLine="579"/>
+      </Position28>
+      <Position29>
+        <Filename Value="main.pas"/>
+        <Caret Line="443" Column="57" TopLine="421"/>
+      </Position29>
+      <Position30>
+        <Filename Value="main.pas"/>
+        <Caret Line="610" Column="37" TopLine="590"/>
+      </Position30>
+    </JumpHistory>
+  </ProjectOptions>
+  <CompilerOptions>
+    <Version Value="11"/>
+    <PathDelim Value="\"/>
+    <Target>
+      <Filename Value="diskcpy"/>
+    </Target>
+    <SearchPaths>
+      <IncludeFiles Value="$(ProjOutDir)"/>
+      <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+    </SearchPaths>
+    <Linking>
+      <Options>
+        <Win32>
+          <GraphicApplication Value="True"/>
+        </Win32>
+      </Options>
+    </Linking>
+    <Other>
+      <CustomOptions Value="-dUseCThreads"/>
+    </Other>
+  </CompilerOptions>
+  <Debugging>
+    <Exceptions Count="3">
+      <Item1>
+        <Name Value="EAbort"/>
+      </Item1>
+      <Item2>
+        <Name Value="ECodetoolError"/>
+      </Item2>
+      <Item3>
+        <Name Value="EFOpenError"/>
+      </Item3>
+    </Exceptions>
+  </Debugging>
+</CONFIG>
